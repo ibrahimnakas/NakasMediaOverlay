@@ -1,0 +1,14 @@
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\MediaOverlay.exe
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\MediaOverlay.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\MediaOverlay.deps.json
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\MediaOverlay.runtimeconfig.json
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\MediaOverlay.pdb
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\Microsoft.Windows.SDK.NET.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\WinRT.Runtime.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.Asio.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.Core.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.Midi.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.Wasapi.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.WinForms.dll
+C:\Users\ibrah\Documents\Visual Studio 18\MediaOverlay\MediaOverlay\MediaOverlay\bin\Release\net8.0-windows10.0.19041.0\publish\NAudio.WinMM.dll

@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D577F4DB-AB6D-08F1-5873-F7D4F17875A6}|MediaOverlay\\MediaOverlay.csproj|c:\\users\\ibrah\\documents\\visual studio 18\\mediaoverlay\\mediaoverlay\\mediaoverlay\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D577F4DB-AB6D-08F1-5873-F7D4F17875A6}|MediaOverlay\\MediaOverlay.csproj|solutionrelative:mediaoverlay\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D577F4DB-AB6D-08F1-5873-F7D4F17875A6}|MediaOverlay\\MediaOverlay.csproj|c:\\users\\ibrah\\documents\\visual studio 18\\mediaoverlay\\mediaoverlay\\mediaoverlay\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D577F4DB-AB6D-08F1-5873-F7D4F17875A6}|MediaOverlay\\MediaOverlay.csproj|solutionrelative:mediaoverlay\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D577F4DB-AB6D-08F1-5873-F7D4F17875A6}|MediaOverlay\\MediaOverlay.csproj|c:\\users\\ibrah\\documents\\visual studio 18\\mediaoverlay\\mediaoverlay\\mediaoverlay\\mediaoverlay.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D577F4DB-AB6D-08F1-5873-F7D4F17875A6}|MediaOverlay\\MediaOverlay.csproj|solutionrelative:mediaoverlay\\mediaoverlay.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MediaOverlay.csproj",
+              "DocumentMoniker": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\MediaOverlay\\MediaOverlay.csproj",
+              "RelativeDocumentMoniker": "MediaOverlay\\MediaOverlay.csproj",
+              "ToolTip": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\MediaOverlay\\MediaOverlay.csproj",
+              "RelativeToolTip": "MediaOverlay\\MediaOverlay.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-13T22:06:45.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\MediaOverlay\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MediaOverlay\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\MediaOverlay\\MainWindow.xaml",
+              "RelativeToolTip": "MediaOverlay\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T21:56:35.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\MediaOverlay\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MediaOverlay\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ibrah\\Documents\\Visual Studio 18\\MediaOverlay\\MediaOverlay\\MediaOverlay\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "MediaOverlay\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAuwM8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T21:56:34.697Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
